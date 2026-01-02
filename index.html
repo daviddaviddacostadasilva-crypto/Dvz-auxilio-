@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DVZ AUXÍLIO</title>
+
+<style>
+body{
+    margin:0;
+    background:#12001f;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    font-family:Arial;
+}
+.app{
+    width:360px;
+    height:700px;
+    background:#1a0033;
+    border-radius:25px;
+    box-shadow:0 0 30px #b300ff;
+    padding:15px;
+    color:#e7b8ff;
+}
+h1{
+    text-align:center;
+    color:#d36bff;
+    letter-spacing:3px;
+}
+.card{
+    background:rgba(179,0,255,.15);
+    border-radius:15px;
+    padding:10px;
+    margin:10px 0;
+}
+input[type=range]{
+    width:100%;
+    accent-color:#b300ff;
+}
+.switch{
+    display:flex;
+    justify-content:space-between;
+}
+button{
+    width:100%;
+    padding:14px;
+    margin-top:10px;
+    border:none;
+    border-radius:18px;
+    background:linear-gradient(90deg,#b300ff,#7a00cc);
+    color:#fff;
+    font-weight:bold;
+    letter-spacing:2px;
+}
+#status{
+    text-align:center;
+    margin-top:10px;
+}
+</style>
+</head>
+
+<body>
+<div class="app">
+<h1>DVZ AUXÍLIO</h1>
+
+<div class="card">Aimbot
+<input type="range" min="0" max="100"></div>
+
+<div class="card">Aumentar Precisão
+<input type="range" min="0" max="100"></div>
+
+<div class="card">Ativar FOV
+<input type="range" min="0" max="100"></div>
+
+<div class="card switch"><span>Cabeça</span><input type="checkbox"></div>
+<div class="card switch"><span>Pescoço</span><input type="checkbox"></div>
+<div class="card switch"><span>Quadril</span><input type="checkbox"></div>
+
+<button onclick="ativar()">ATIVAR SISTEMA</button>
+<button onclick="abrir()">ABRIR FREE FIRE</button>
+
+<div id="status"></div>
+</div>
+
+<script>
+function ativar(){
+    status.innerText="Sistema ativado ✔";
+}
+function abrir(){
+    status.innerText="Abrindo Free Fire...";
+    setTimeout(()=>status.innerText="Free Fire iniciado ✔",2000);
+}
+</script>
+</body>
+</html>
